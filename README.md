@@ -1,0 +1,1 @@
+to repozytorium kontynuuje poprzednie od ok. etap 3 krok 3
