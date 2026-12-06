@@ -1,6 +1,12 @@
 #!/usr/bin/env bash
 
 set -euo pipefail
+
+if ! command -v dotnet >/dev/null 2>&1; then
+  echo "ERROR: dotnet SDK is not installed or not in PATH."
+  exit 1
+fi
+
 PROJECT_PATH="${1:-}"
 
 if [[ -z "$PROJECT_PATH" ]]; then
