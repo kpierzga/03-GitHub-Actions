@@ -56,3 +56,6 @@ jobs:
         shell: bash
         run: dotnet build "$PROJECT_PATH" --configuration ${{ env.BUILD_CONFIGURATION }} --no-restore
 
+      - name: Run project
+        shell: bash
+        run: timeout 30s dotnet run --project "$PROJECT_PATH" --configuration ${{ env.BUILD_CONFIGURATION }} --no-build
